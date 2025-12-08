@@ -1,0 +1,40 @@
+{
+  "movies": [
+    {
+      "id": "1",
+      "title": "Inception",
+      "genre": "Sci-Fi",
+      "year": 2010
+    },
+    {
+      "id": "2",
+      "title": "Pulp Fiction",
+      "genre": "Crime",
+      "year": 1994
+    },
+    {
+      "id": "3",
+      "title": "Dune",
+      "genre": "Sci-Fi",
+      "year": 2021
+    },
+    {
+      "id": "df1d",
+      "title": "something",
+      "genre": "thriller",
+      "year": 2022
+    },
+    {
+      "id": "e7bc",
+      "title": "Business Proposal",
+      "genre": "Romance and Comedy",
+      "year": 2021
+    },
+    {
+      "id": "4ac5",
+      "title": "then you try making it",
+      "genre": "Romance and Comedy",
+      "year": 2025
+    }
+  ]
+}

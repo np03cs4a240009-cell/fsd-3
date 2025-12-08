@@ -2,32 +2,55 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Movie Manager</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <h1>Movie Collection Manager</h1>
+    <div class="app-container">
+      <h1 class="app-title">Movie Collection Manager</h1>
 
-    <form id="add-movie-form" class="card">
-      <h3>Add New Movie</h3>
-      <input type="text" id="title" placeholder="Title" required />
-      <input type="text" id="genre" placeholder="Genre" />
-      <input type="number" id="year" placeholder="Release Year" required />
-      <button type="submit" class="btn">Add Movie</button>
-    </form>
+      <div class="card">
+        <h3>Add New Movie</h3>
 
-    <hr />
+        <form id="add-movie-form">
+          <div class="input-group">
+            <input type="text" id="title" placeholder="Movie Title" required />
+          </div>
 
-    <h2>Movie List</h2>
+          <div class="input-group">
+            <input type="text" id="genre" placeholder="Genre" />
+          </div>
 
-    <input
-      type="text"
-      id="search-input"
-      placeholder="Search movies by title or genre"
-      class="search-bar"
-    />
+          <div class="input-group">
+            <input
+              type="number"
+              id="year"
+              placeholder="Release Year"
+              required
+            />
+          </div>
 
-    <div id="movie-list"></div>
+          <button type="submit" class="primary-btn">Add Movie</button>
+        </form>
+      </div>
+
+      <div class="search-container">
+        <input
+          type="text"
+          id="search-input"
+          placeholder=" Search by title or genre..."
+        />
+      </div>
+
+      <div id="movie-list" class="movie-grid"></div>
+    </div>
 
     <script src="script.js"></script>
   </body>
